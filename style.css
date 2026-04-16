@@ -1,0 +1,39 @@
+body {
+font-family: Arial;
+text-align: center;
+background: linear-gradient(to right, #667eea, #764ba2);
+color: white;
+}
+
+h1 { margin: 20px; }
+
+.form input, .form button {
+padding: 10px;
+margin: 5px;
+border-radius: 5px;
+border: none;
+}
+
+table {
+margin: 20px auto;
+border-collapse: collapse;
+width: 70%;
+background: white;
+color: black;
+}
+
+th, td {
+padding: 10px;
+border: 1px solid #ddd;
+}
+
+button {
+cursor: pointer;
+background: #333;
+color: white;
+}
+
+canvas {
+margin-top: 30px;
+background: white;
+}

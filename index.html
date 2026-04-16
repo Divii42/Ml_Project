@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Performance Pro</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>📊 Student Performance Dashboard</h1>
+
+<div class="form">
+<input type="text" id="name" placeholder="Student Name">
+<input type="number" id="marks" placeholder="Marks">
+<button onclick="addStudent()">Add</button>
+</div>
+
+<table id="table">
+<thead>
+<tr>
+<th>Name</th>
+<th>Marks</th>
+<th>Grade</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+
+<canvas id="chart"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
